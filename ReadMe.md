@@ -1,6 +1,6 @@
 # J.A.R.V.I.S — Personal Voice Assistant
 
-A Python-based personal voice assistant inspired by the AI system from Iron Man. Built as an independent project after completing a Python course, combining self-learned skills with independent research, tutorial references, and AI-assisted concept understanding.
+A Python-based personal voice assistant inspired by the AI system from Iron Man. Built as an independent project after completing my Python course, combining self-learned skills with independent research, tutorial references and AI-assisted concept understanding.
 
 ---
 
@@ -8,7 +8,8 @@ A Python-based personal voice assistant inspired by the AI system from Iron Man.
 
 After finishing my Python course, I wanted to build something real — not just a tutorial clone, but a project I could actually use and be proud of. J.A.R.V.I.S is that project.
 
-I designed the entire feature set myself, wrote and structured the code myself, and debugged every single error independently. Throughout the process I used tutorials as learning references and AI tools for concept clarification — but every line of code was written, understood, and fixed by me. This project pushed me through real-world problems like deprecated packages, regional API restrictions, quota limits, and version conflicts — and I solved all of them.
+I designed the entire feature set myself, wrote and structured the code myself, and debugged every single error independently. Throughout the process I used tutorials as learning references and AI tools for concept clarification — but every line of code was written, understood, and fixed by me. This project pushed me through real-world problems like deprecated packages, regional API restrictions, quota limits, and version conflicts — and solved all of them.
+At first I was thinking to design the system to open sites in browser and playing music only then I thought to make it interactive with user so I added AI with that. User can naturally communicate and ask anything to JARVIS. 
 
 ---
 
@@ -119,20 +120,20 @@ python main.py
 | Open ChatGPT | Opens ChatGPT in the browser |
 | Open Claude | Opens Claude in the browser |
 | Play Aadat | Plays the song from your music library |
-| Play Sajni | Plays Sajni from your music library |
 | Jarvis say me a joke | Tells a joke |
 | How are you? | Starts a small talk conversation |
 | What are you doing? | Replies "Waiting for your command, sir" |
 | Who are you? | Introduces itself |
-| Tell me about Bangladesh | Answered by Groq AI |
-| Any question | Answered by Groq AI |
+| Tell me about Bangladesh | Answered by AI |
+| Any question | Answered by AI |
+| Any natural Communication| Answered by AI |
 | Goodbye / Exit / Bye | Shuts down Jarvis |
 
 ---
 
 ## Music Library
 
-The `musiclibrary.py` file contains a personal playlist with direct YouTube links. Currently includes Aadat, Aaoge Tum Kabhi, Choo Loo, Sajni, Love Me Not, Tere Bin, Back to Friends, End of Beginning, Kesariya, Raataan Lambiyan, Perfect, Sky Full of Stars, and Blinding Lights.
+The `musiclibrary.py` file contains a personal playlist with direct YouTube links. Currently includes Aadat, Aaoge Tum Kabhi, Choo Loo, Love Me Not, Tere Bin, Back to Friends, End of Beginning, Perfect and etc. 
 
 To add a new song, open `musiclibrary.py` and add a new line:
 
